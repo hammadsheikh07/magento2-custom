@@ -1,0 +1,106 @@
+# Magento 2 .gitignore
+
+# Magento specific
+/var/*
+!/var/.htaccess
+!/var/cache/.htaccess
+!/var/composer_home/.htaccess
+!/var/export/.htaccess
+!/var/import/.htaccess
+!/var/import_history/.htaccess
+!/var/log/.htaccess
+!/var/page_cache/.htaccess
+!/var/session/.htaccess
+!/var/tmp/.htaccess
+!/var/view_preprocessed/.htaccess
+
+/generated/*
+!/generated/.htaccess
+!/generated/code/.htaccess
+!/generated/metadata/.htaccess
+
+/pub/static/*
+!/pub/static/.htaccess
+!/pub/static/.htaccess.sample
+
+/pub/media/*
+!/pub/media/.htaccess
+!/pub/media/catalog/.htaccess
+!/pub/media/customer/.htaccess
+!/pub/media/downloadable/.htaccess
+!/pub/media/import/.htaccess
+!/pub/media/custom/.htaccess
+
+# Composer
+/vendor/
+/composer.lock
+/auth.json
+!auth.json.sample
+
+# Node.js
+/node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Environment and configuration
+.env
+.env.local
+.env.*.local
+app/etc/env.php
+app/etc/config.php
+app/etc/config.local.php
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+*.old
+
+# Test coverage
+/coverage/
+.nyc_output/
+phpunit.xml
+.phpunit.result.cache
+
+# Build files
+/dist/
+/build/
+
+# Other
+*.zip
+*.tar
+*.tar.gz
+*.rar
+.cache/
+
